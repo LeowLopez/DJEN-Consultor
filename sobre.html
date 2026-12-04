@@ -3,279 +3,129 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sobre - DJEN Consultor</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        .sobre-content {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 60px 20px;
-        }
-
-        .sobre-header {
-            text-align: center;
-            margin-bottom: 60px;
-        }
-
-        .sobre-header h1 {
-            font-size: 42px;
-            margin-bottom: 20px;
-        }
-
-        .sobre-header p {
-            font-size: 18px;
-            color: var(--text-secondary);
-        }
-
-        .sobre-section {
-            background: var(--bg-primary);
-            border-radius: 12px;
-            padding: 40px;
-            margin-bottom: 30px;
-            border: 1px solid var(--border);
-        }
-
-        .sobre-section h2 {
-            font-size: 28px;
-            margin-bottom: 20px;
-            display: flex;
-            align-items: center;
-            gap: 15px;
-            color: var(--primary);
-        }
-
-        .sobre-section h2 i {
-            font-size: 32px;
-        }
-
-        .sobre-section p {
-            color: var(--text-secondary);
-            line-height: 1.8;
-            margin-bottom: 15px;
-        }
-
-        .sobre-section ul {
-            list-style: none;
-            padding: 0;
-        }
-
-        .sobre-section ul li {
-            padding: 10px 0;
-            padding-left: 30px;
-            position: relative;
-            color: var(--text-secondary);
-        }
-
-        .sobre-section ul li::before {
-            content: '\f00c';
-            font-family: 'Font Awesome 6 Free';
-            font-weight: 900;
-            position: absolute;
-            left: 0;
-            color: var(--primary);
-        }
-
-        .tech-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-            gap: 20px;
-            margin-top: 20px;
-        }
-
-        .tech-item {
-            background: var(--bg-secondary);
-            padding: 20px;
-            border-radius: 8px;
-            text-align: center;
-            border: 1px solid var(--border);
-        }
-
-        .tech-item i {
-            font-size: 32px;
-            color: var(--primary);
-            margin-bottom: 10px;
-        }
-
-        .tech-item span {
-            display: block;
-            font-weight: 600;
-            color: var(--text-primary);
-        }
-
-        .cta-box {
-            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-            color: white;
-            padding: 40px;
-            border-radius: 12px;
-            text-align: center;
-            margin-top: 40px;
-        }
-
-        .cta-box h2 {
-            font-size: 32px;
-            margin-bottom: 15px;
-        }
-
-        .cta-box p {
-            font-size: 18px;
-            margin-bottom: 25px;
-            opacity: 0.9;
-        }
-
-        .cta-box .btn {
-            background: white;
-            color: var(--primary);
-        }
-
-        .cta-box .btn:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-        }
-    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://comunicaapi.pje.jus.br; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="description" content="O que é o DJEN Consultor, como seus dados são tratados e quais são os limites da API pública do CNJ.">
+    <meta name="theme-color" content="#045742">
+    <meta name="color-scheme" content="light dark">
+    <title>Sobre e privacidade - DJEN Consultor</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/icons/icon-192.png" type="image/png" sizes="192x192">
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/theme-init.js"></script>
+    <script type="module" src="js/app.js"></script>
 </head>
 
 <body>
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-brand">
-                <i class="fas fa-gavel"></i>
+    <ul class="skip-links" aria-label="Atalhos de teclado">
+        <li><a href="#conteudo" accesskey="1">Ir para o conteúdo <kbd>1</kbd></a></li>
+        <li><a href="#primaryNav" accesskey="2">Ir para o menu <kbd>2</kbd></a></li>
+        <li><a href="consulta.html#searchForm" accesskey="3">Ir para a busca <kbd>3</kbd></a></li>
+        <li><a href="#rodape" accesskey="4">Ir para o rodapé <kbd>4</kbd></a></li>
+    </ul>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">
+                <svg class="icon brand-icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-logo"></use></svg>
                 <span>DJEN Consultor</span>
-            </div>
-            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Menu">
-                <i class="fas fa-bars"></i>
-            </button>
-            <div class="nav-links" id="navLinks">
-                <a href="index.html">Início</a>
-                <a href="consulta.html">Consultar</a>
-                <a href="sobre.html">Sobre</a>
-                <a href="contato.html">Contato</a>
-            </div>
-            <button id="themeToggle" class="theme-toggle" aria-label="Alternar tema">
-                <i class="fas fa-moon"></i>
-            </button>
-        </div>
-    </nav>
-    <main class="sobre-content">
-        <div class="sobre-header">
-            <h1>Sobre o DJEN Consultor</h1>
-            <p>Uma ferramenta moderna e eficiente para consulta de comunicações judiciais</p>
-        </div>
-
-        <div class="sobre-section">
-            <h2><i class="fas fa-bullseye"></i> O que é?</h2>
-            <p>
-                O DJEN Consultor é uma aplicação web gratuita que permite consultar múltiplas comunicações processuais
-                através da API pública do Diário de Justiça Eletrônico Nacional (DJEN).
-            </p>
-            <p>
-                Desenvolvida para facilitar o trabalho de advogados, procuradores, defensores públicos e demais
-                operadores do direito, a ferramenta automatiza o processo de consulta, permitindo verificar várias
-                intimações, editais e outras comunicações de forma rápida e organizada.
-            </p>
-        </div>
-
-        <div class="sobre-section">
-            <h2><i class="fas fa-rocket"></i> Funcionalidades</h2>
-            <ul>
-                <li>Consulta em lote de múltiplos processos simultaneamente</li>
-                <li>Extração automática de números de processo do texto colado</li>
-                <li>Filtros avançados por data, tribunal, órgão e tipo de comunicação</li>
-                <li>Interface responsiva com suporte a modo claro e escuro</li>
-                <li>Visualização organizada dos resultados em cards informativos</li>
-                <li>Exportação de dados em formato JSON</li>
-                <li>Estatísticas detalhadas sobre as consultas realizadas</li>
-                <li>Links diretos para os documentos originais</li>
-            </ul>
-        </div>
-
-        <div class="sobre-section">
-            <h2><i class="fas fa-code"></i> Tecnologias Utilizadas</h2>
-            <div class="tech-grid">
-                <div class="tech-item">
-                    <i class="fab fa-html5"></i>
-                    <span>HTML5</span>
-                </div>
-                <div class="tech-item">
-                    <i class="fab fa-css3-alt"></i>
-                    <span>CSS3</span>
-                </div>
-                <div class="tech-item">
-                    <i class="fab fa-js"></i>
-                    <span>JavaScript</span>
-                </div>
-                <div class="tech-item">
-                    <i class="fas fa-server"></i>
-                    <span>API DJEN</span>
-                </div>
-            </div>
-        </div>
-
-        <div class="sobre-section">
-            <h2><i class="fas fa-shield-alt"></i> Privacidade e Segurança</h2>
-            <p>
-                O DJEN Consultor respeita sua privacidade. Todas as consultas são realizadas diretamente do seu
-                navegador para a API pública do DJEN, sem passar por servidores intermediários.
-            </p>
-            <p>
-                Nenhum dado de processo ou resultado é armazenado em nossos servidores. As informações permanecem apenas
-                no seu navegador e podem ser excluídas a qualquer momento.
-            </p>
-        </div>
-
-        <!--   <div class="sobre-section">
-            <h2><i class="fas fa-balance-scale"></i> Código Aberto</h2>
-            <p>
-                Este projeto é de código aberto e está disponível no GitHub. Contribuições, sugestões e reportes de bugs são sempre bem-vindos!
-            </p>
-            <p>
-                O código fonte pode ser utilizado, modificado e distribuído livremente, respeitando os termos da licença do projeto.
-            </p>
-        </div> -->
-
-        <div class="cta-box">
-            <h2>Pronto para começar?</h2>
-            <p>Experimente agora e facilite suas consultas processuais</p>
-            <a href="consulta.html" class="btn btn-large">
-                <i class="fas fa-search"></i>
-                Iniciar Consulta
             </a>
+            <nav id="primaryNav" class="primary-nav" aria-label="Principal" tabindex="-1">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="consulta.html">Consultar</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="contato.html">Ajuda e contato</a></li>
+                    <li><a href="acessibilidade.html">Acessibilidade</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button type="button" id="installBtn" class="icon-btn" hidden title="Instalar aplicativo">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-install"></use></svg><span class="visually-hidden">Instalar aplicativo</span>
+                </button>
+                <button type="button" id="themeToggle" class="icon-btn">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-contrast"></use></svg><span class="visually-hidden">Alternar tema</span>
+                </button>
+                <button type="button" id="menuToggle" class="icon-btn menu-toggle" aria-controls="primaryNav" aria-expanded="false">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-menu"></use></svg><span class="visually-hidden">Abrir menu</span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <div id="offlineBanner" class="offline-banner" role="status" hidden>
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-offline"></use></svg> Você está sem internet. Buscas salvas e o histórico continuam disponíveis, mas novas consultas precisam de conexão.
+    </div>
+
+    <main id="conteudo" class="prose-page" tabindex="-1">
+        <div class="container narrow prose">
+            <h1>Sobre o DJEN Consultor</h1>
+            <p class="lead">Uma interface mais simples para a API pública de comunicações processuais do Conselho Nacional de Justiça.</p>
+
+            <h2 id="o-que-e">O que é</h2>
+            <p>Desde 2024, intimações, citações por edital e outras comunicações dos tribunais brasileiros passaram a ser publicadas no Diário de Justiça Eletrônico Nacional (DJEN), mantido pelo CNJ. O conteúdo é público e pode ser consultado pelo portal oficial ou pela API do Comunica PJe.</p>
+            <p>O DJEN Consultor organiza essa consulta: aceita vários processos de uma vez, busca por OAB ou nome, agrupa os resultados por processo, destaca o que é novo e exporta em formatos fáceis de ler e arquivar.</p>
+
+            <h2 id="para-quem">Para quem</h2>
+            <p>Advogados, estagiários, departamentos jurídicos, defensores e qualquer pessoa que acompanhe um processo e queira saber se houve publicação, sem precisar entrar no site de cada tribunal.</p>
+
+            <h2 id="privacidade">Privacidade</h2>
+            <ul>
+                <li><strong>Sem cadastro, sem rastreamento.</strong> Não há login, cookies de publicidade, analytics ou fontes e scripts de terceiros.</li>
+                <li><strong>Sem servidor intermediário.</strong> Cada consulta sai do seu navegador direto para <code>comunicaapi.pje.jus.br</code>. O CNJ recebe o seu endereço IP, como em qualquer acesso ao portal oficial.</li>
+                <li><strong>Dados guardados só no aparelho.</strong> Buscas salvas, histórico e o registro do que você já viu ficam no armazenamento local do navegador (IndexedDB). Você pode apagar tudo em <a href="consulta.html#historyTitle">Consultar &gt; Apagar dados deste aparelho</a>.</li>
+                <li><strong>Links compartilhados levam os filtros.</strong> Ao compartilhar uma busca, o link contém os números de processo, a OAB ou os nomes pesquisados.</li>
+            </ul>
+            <p>As comunicações contêm dados pessoais de partes e advogados publicados por determinação legal. Use-os de acordo com a Lei Geral de Proteção de Dados (Lei 13.709/2018) e evite republicá-los fora do contexto do processo.</p>
+
+            <h2 id="limites">Limites da API do CNJ</h2>
+            <p>A ferramenta depende de um serviço público que não é controlado por ela. Na prática:</p>
+            <ul>
+                <li><strong>Limite de ritmo.</strong> A API restringe a quantidade de consultas por conexão. O DJEN Consultor faz no máximo uma requisição por segundo e, se receber o aviso de excesso (erro 429), espera cerca de um minuto antes de continuar. Essa pausa é lembrada mesmo se você recarregar a página.</li>
+                <li><strong>Somente do Brasil.</strong> A API recusa conexões de fora do país (erro 403). VPNs e proxies estrangeiros causam o mesmo bloqueio.</li>
+                <li><strong>Volume por consulta.</strong> Buscas muito amplas são limitadas a alguns milhares de resultados. Restrinja o período ou informe o tribunal.</li>
+                <li><strong>Sem valor de certidão.</strong> O que aparece aqui é informativo. Para contagem de prazos, use a certidão oficial de cada comunicação, disponível no botão <em>Certidão</em>.</li>
+            </ul>
+
+            <h2 id="tecnologia">Como é feito</h2>
+            <p>HTML, CSS e JavaScript sem frameworks, servidos como arquivos estáticos. Funciona como aplicativo instalável (PWA) com service worker para uso sem internet. O PDF é gerado no próprio aparelho com a biblioteca jsPDF. O código está no <a href="https://github.com/LeowLopez/DJEN-Consultor" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-external"></use></svg><span class="visually-hidden"> (abre em nova janela)</span></a>.</p>
+
+            <h2 id="aviso">Aviso</h2>
+            <p>Projeto independente, sem vínculo com o Conselho Nacional de Justiça, o PJe ou qualquer tribunal. As marcas citadas pertencem aos respectivos titulares.</p>
+
+            <p class="center"><a class="btn btn-primary btn-large" href="consulta.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-search"></use></svg> Começar uma consulta</a></p>
         </div>
     </main>
 
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>DJEN Consultor</h4>
-                    <p>Ferramenta gratuita para consulta de comunicações judiciais através da API pública do DJEN.</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Links Rápidos</h4>
-                    <ul>
-                        <li><a href="consulta.html">Consultar</a></li>
-                        <li><a href="sobre.html">Sobre</a></li>
-                        <li><a href="contato.html">Contato</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Recursos</h4>
-                    <ul>
-                        <li><a href="https://comunicaapi.pje.jus.br/api/v1/comunicacao" target="_blank">API DJEN</a>
-                        </li>
-                        <li><a href="https://github.com" target="_blank">GitHub</a></li>
-                    </ul>
-                </div>
+
+    <footer id="rodape" class="site-footer" tabindex="-1">
+        <div class="footer-inner">
+            <div class="footer-col">
+                <p class="footer-title">DJEN Consultor</p>
+                <p>Ferramenta independente e gratuita para consultar comunicações processuais publicadas no Diário de Justiça Eletrônico Nacional. Não é um serviço oficial e não tem vínculo com o CNJ ou com tribunais.</p>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 DJEN Consultor.</p>
+            <nav class="footer-col" aria-label="Rodapé">
+                <p class="footer-title">Páginas</p>
+                <ul>
+                    <li><a href="consulta.html">Consultar</a></li>
+                    <li><a href="sobre.html#privacidade">Privacidade</a></li>
+                    <li><a href="contato.html">Ajuda e contato</a></li>
+                    <li><a href="acessibilidade.html">Acessibilidade</a></li>
+                </ul>
+            </nav>
+            <div class="footer-col">
+                <p class="footer-title">Fontes oficiais</p>
+                <ul>
+                    <li><a href="https://comunica.pje.jus.br/" target="_blank" rel="noopener noreferrer">Portal Comunica PJe (DJEN) <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-external"></use></svg><span class="visually-hidden"> (abre em nova janela)</span></a></li>
+                    <li><a href="https://www.cnj.jus.br/" target="_blank" rel="noopener noreferrer">Conselho Nacional de Justiça <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-external"></use></svg><span class="visually-hidden"> (abre em nova janela)</span></a></li>
+                    <li><a href="https://github.com/LeowLopez/DJEN-Consultor" target="_blank" rel="noopener noreferrer">Código-fonte no GitHub <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-external"></use></svg><span class="visually-hidden"> (abre em nova janela)</span></a></li>
+                </ul>
             </div>
         </div>
+        <p class="footer-bottom">&copy; <span id="year">2026</span> DJEN Consultor.</p>
     </footer>
-
-    <script src="theme.js"></script>
-    <script src="menu.js"></script>
 </body>
 
 </html>

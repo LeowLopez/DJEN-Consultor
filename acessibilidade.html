@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://comunicaapi.pje.jus.br; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="description" content="Declaração de acessibilidade do DJEN Consultor: padrões seguidos (WCAG 2.2, ABNT NBR 17225, eMAG), recursos, atalhos e limitações.">
+    <meta name="theme-color" content="#045742">
+    <meta name="color-scheme" content="light dark">
+    <title>Acessibilidade - DJEN Consultor</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/icons/icon-192.png" type="image/png" sizes="192x192">
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/theme-init.js"></script>
+    <script type="module" src="js/app.js"></script>
+</head>
+
+<body>
+    <ul class="skip-links" aria-label="Atalhos de teclado">
+        <li><a href="#conteudo" accesskey="1">Ir para o conteúdo <kbd>1</kbd></a></li>
+        <li><a href="#primaryNav" accesskey="2">Ir para o menu <kbd>2</kbd></a></li>
+        <li><a href="consulta.html#searchForm" accesskey="3">Ir para a busca <kbd>3</kbd></a></li>
+        <li><a href="#rodape" accesskey="4">Ir para o rodapé <kbd>4</kbd></a></li>
+    </ul>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">
+                <svg class="icon brand-icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-logo"></use></svg>
+                <span>DJEN Consultor</span>
+            </a>
+            <nav id="primaryNav" class="primary-nav" aria-label="Principal" tabindex="-1">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="consulta.html">Consultar</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="contato.html">Ajuda e contato</a></li>
+                    <li><a href="acessibilidade.html">Acessibilidade</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button type="button" id="installBtn" class="icon-btn" hidden title="Instalar aplicativo">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-install"></use></svg><span class="visually-hidden">Instalar aplicativo</span>
+                </button>
+                <button type="button" id="themeToggle" class="icon-btn">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-contrast"></use></svg><span class="visually-hidden">Alternar tema</span>
+                </button>
+                <button type="button" id="menuToggle" class="icon-btn menu-toggle" aria-controls="primaryNav" aria-expanded="false">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-menu"></use></svg><span class="visually-hidden">Abrir menu</span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <div id="offlineBanner" class="offline-banner" role="status" hidden>
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-offline"></use></svg> Você está sem internet. Buscas salvas e o histórico continuam disponíveis, mas novas consultas precisam de conexão.
+    </div>
+
+    <main id="conteudo" class="prose-page" tabindex="-1">
+        <div class="container narrow prose">
+            <h1>Acessibilidade</h1>
+            <p class="lead">O DJEN Consultor busca ser utilizável por todas as pessoas, inclusive quem usa leitor de tela, navega só pelo teclado, amplia a tela ou precisa de alto contraste.</p>
+
+            <h2 id="padroes">Padrões de referência</h2>
+            <ul>
+                <li><a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener noreferrer">WCAG 2.2 <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-external"></use></svg><span class="visually-hidden"> (abre em nova janela)</span></a> (W3C), nível AA como meta;</li>
+                <li>ABNT NBR 17225:2025 – Acessibilidade em conteúdo e aplicações web;</li>
+                <li><a href="https://emag.governoeletronico.gov.br/" target="_blank" rel="noopener noreferrer">eMAG 3.1 <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-external"></use></svg><span class="visually-hidden"> (abre em nova janela)</span></a> – Modelo de Acessibilidade em Governo Eletrônico, nas recomendações aplicáveis a um serviço não governamental.</li>
+            </ul>
+
+            <h2 id="recursos">Recursos disponíveis</h2>
+            <ul>
+                <li>Links de salto no início de cada página e atalhos de teclado (tabela abaixo);</li>
+                <li>Navegação completa por teclado, com indicador de foco visível;</li>
+                <li>Quatro temas: do sistema, claro, escuro e alto contraste (botão no topo);</li>
+                <li>Mensagens de andamento, erros e confirmações anunciadas a leitores de tela;</li>
+                <li>Erros de formulário identificados no campo e resumidos no topo, com link para cada campo;</li>
+                <li>Textos redimensionáveis até 200% e layout que se adapta a 320 px de largura sem rolagem horizontal;</li>
+                <li>Animações reduzidas quando o sistema pede “reduzir movimento”;</li>
+                <li>Avisos não desaparecem enquanto o ponteiro ou o foco estão sobre eles; mensagens de erro ficam até serem fechadas;</li>
+                <li>Links que abrem nova janela são identificados.</li>
+            </ul>
+
+            <h2 id="atalhos">Atalhos de teclado</h2>
+            <table class="table">
+                <caption>Atalhos de acesso (padrão eMAG)</caption>
+                <thead><tr><th scope="col">Tecla</th><th scope="col">Destino</th></tr></thead>
+                <tbody>
+                    <tr><td><kbd>1</kbd></td><td>Conteúdo principal</td></tr>
+                    <tr><td><kbd>2</kbd></td><td>Menu principal</td></tr>
+                    <tr><td><kbd>3</kbd></td><td>Formulário de busca</td></tr>
+                    <tr><td><kbd>4</kbd></td><td>Rodapé</td></tr>
+                </tbody>
+            </table>
+            <p>Como usar: no Chrome e no Edge (Windows), <kbd>Alt</kbd> + número; no Firefox (Windows), <kbd>Alt</kbd> + <kbd>Shift</kbd> + número; no macOS, <kbd>Control</kbd> + <kbd>Option</kbd> + número. Os links de salto também aparecem ao pressionar <kbd>Tab</kbd> no início da página.</p>
+
+            <h2 id="limitacoes">Limitações conhecidas</h2>
+            <ul>
+                <li><strong>Texto das comunicações.</strong> O conteúdo vem dos sistemas dos tribunais. A ferramenta remove formatação perigosa e títulos que quebrariam a estrutura da página, mas não consegue corrigir textos mal estruturados na origem, como tabelas sem cabeçalho.</li>
+                <li><strong>PDF exportado.</strong> O arquivo tem idioma, título e links clicáveis, mas não é um PDF com marcação completa (PDF/UA). Para leitores de tela, prefira a planilha (CSV) ou a impressão do navegador, que preserva a estrutura da página.</li>
+                <li><strong>Documentos externos.</strong> Os links “Documento” e “Certidão” abrem arquivos dos tribunais e do CNJ, cuja acessibilidade não depende deste projeto.</li>
+            </ul>
+
+            <h2 id="reportar">Encontrou uma barreira?</h2>
+            <p>Descreva o problema, a página, o navegador e a tecnologia assistiva usada em uma <a href="https://github.com/LeowLopez/DJEN-Consultor/issues/new?labels=acessibilidade" target="_blank" rel="noopener noreferrer">issue no GitHub <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-external"></use></svg><span class="visually-hidden"> (abre em nova janela)</span></a>. Relatos de acessibilidade têm prioridade.</p>
+
+            <p class="muted">Última revisão desta declaração: dezembro de 2026.</p>
+        </div>
+    </main>
+
+
+    <footer id="rodape" class="site-footer" tabindex="-1">
+        <div class="footer-inner">
+            <div class="footer-col">
+                <p class="footer-title">DJEN Consultor</p>
+                <p>Ferramenta independente e gratuita para consultar comunicações processuais publicadas no Diário de Justiça Eletrônico Nacional. Não é um serviço oficial e não tem vínculo com o CNJ ou com tribunais.</p>
+            </div>
+            <nav class="footer-col" aria-label="Rodapé">
+                <p class="footer-title">Páginas</p>
+                <ul>
+                    <li><a href="consulta.html">Consultar</a></li>
+                    <li><a href="sobre.html#privacidade">Privacidade</a></li>
+                    <li><a href="contato.html">Ajuda e contato</a></li>
+                    <li><a href="acessibilidade.html">Acessibilidade</a></li>
+                </ul>
+            </nav>
+            <div class="footer-col">
+                <p class="footer-title">Fontes oficiais</p>
+                <ul>
+                    <li><a href="https://comunica.pje.jus.br/" target="_blank" rel="noopener noreferrer">Portal Comunica PJe (DJEN) <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-external"></use></svg><span class="visually-hidden"> (abre em nova janela)</span></a></li>
+                    <li><a href="https://www.cnj.jus.br/" target="_blank" rel="noopener noreferrer">Conselho Nacional de Justiça <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-external"></use></svg><span class="visually-hidden"> (abre em nova janela)</span></a></li>
+                    <li><a href="https://github.com/LeowLopez/DJEN-Consultor" target="_blank" rel="noopener noreferrer">Código-fonte no GitHub <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-external"></use></svg><span class="visually-hidden"> (abre em nova janela)</span></a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer-bottom">&copy; <span id="year">2026</span> DJEN Consultor.</p>
+    </footer>
+</body>
+
+</html>
