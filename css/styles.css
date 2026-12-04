@@ -816,7 +816,7 @@ mark { background: var(--mark-bg); color: var(--mark-text); border-radius: 2px; 
 .section { padding: 56px 0; }
 .section-alt { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
 .section-title { text-align: center; font-size: 1.7rem; margin-bottom: 28px; }
-.feature-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; }
+.feature-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 18px; }
 .feature { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; }
 .feature p { color: var(--muted); margin: 0; }
 .feature-icon { width: 34px; height: 34px; color: var(--primary); margin-bottom: 10px; }
