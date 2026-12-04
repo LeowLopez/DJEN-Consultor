@@ -1,0 +1,25 @@
+{
+    "name": "DJEN Consultor",
+    "short_name": "DJEN",
+    "description": "Consulta de intimações, citações e editais publicados no Diário de Justiça Eletrônico Nacional.",
+    "lang": "pt-BR",
+    "dir": "ltr",
+    "id": "./",
+    "start_url": "./consulta.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "any",
+    "background_color": "#f5f6f8",
+    "theme_color": "#045742",
+    "categories": ["productivity", "utilities", "business"],
+    "icons": [
+        { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+        { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+        { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+        { "src": "assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+    ],
+    "shortcuts": [
+        { "name": "Buscar por processo", "url": "./consulta.html?modo=processo", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] },
+        { "name": "Buscar por OAB", "url": "./consulta.html?modo=oab", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] }
+    ]
+}

@@ -1,0 +1,63 @@
+{
+    "status": "success",
+    "message": "Sucesso",
+    "count": 3,
+    "items": [
+        {
+            "id": 1,
+            "hash": "abc123",
+            "numero_processo": "50019289520194047109",
+            "numeroprocessocommascara": "5001928-95.2019.4.04.7109",
+            "data_disponibilizacao": "2026-12-03",
+            "siglaTribunal": "TRF4",
+            "nomeOrgao": "1ª Vara Federal de Santa Maria",
+            "tipoComunicacao": "Intimação",
+            "tipoDocumento": "Despacho",
+            "nomeClasse": "PROCEDIMENTO COMUM CÍVEL",
+            "meio": "D",
+            "meiocompleto": "Diário de Justiça Eletrônico Nacional",
+            "link": "https://eproc.jfrs.jus.br/eprocV2/controlador.php?acao=acessar_documento&doc=1",
+            "texto": "<p>Intime-se a parte autora para se <b>manifestar</b> sobre os documentos, no prazo de 15 (quinze) dias.</p><script>alert('xss')</script><img src=x onerror=alert(1)>",
+            "status": "P",
+            "motivo_cancelamento": null,
+            "destinatarios": [
+                { "nome": "JOÃO DA SILVA SANTOS", "polo": "A" },
+                { "nome": "UNIÃO FEDERAL", "polo": "P" }
+            ],
+            "destinatarioadvogados": [
+                { "advogado": { "nome": "CARLOS ROBERTO MENDES", "numero_oab": "123456", "uf_oab": "RS" } }
+            ]
+        },
+        {
+            "id": 2,
+            "hash": "def456",
+            "numero_processo": "50019289520194047109",
+            "numeroprocessocommascara": "5001928-95.2019.4.04.7109",
+            "data_disponibilizacao": "2026-11-28",
+            "siglaTribunal": "TRF4",
+            "nomeOrgao": "1ª Vara Federal de Santa Maria",
+            "tipoComunicacao": "Intimação",
+            "tipoDocumento": "Sentença",
+            "nomeClasse": "PROCEDIMENTO COMUM CÍVEL",
+            "meiocompleto": "Diário de Justiça Eletrônico Nacional",
+            "link": "https://eproc.jfrs.jus.br/eprocV2/controlador.php?acao=acessar_documento&doc=2",
+            "texto": "<h1>SENTENÇA</h1><p>Ante o exposto, JULGO PROCEDENTE o pedido.</p><a href=\"javascript:alert(1)\">clique</a>",
+            "destinatarios": [{ "nome": "JOÃO DA SILVA SANTOS", "polo": "A" }],
+            "destinatarioadvogados": []
+        },
+        {
+            "id": 3,
+            "hash": "ghi789",
+            "numeroProcesso": "00012347120248260100",
+            "datadisponibilizacao": "2026-12-01",
+            "siglaTribunal": "TJSP",
+            "nomeOrgao": "1ª Vara Cível do Foro Central",
+            "tipoComunicacao": "Edital",
+            "meiocompleto": "Edital",
+            "link": "javascript:alert(1)",
+            "texto": "Não foi possível extrair conteúdo do documento",
+            "destinatarios": [],
+            "destinatarioadvogados": []
+        }
+    ]
+}

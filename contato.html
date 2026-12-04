@@ -3,473 +3,150 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contato - DJEN Consultor</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        .contato-content {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 60px 20px;
-        }
-
-        .contato-header {
-            text-align: center;
-            margin-bottom: 60px;
-        }
-
-        .contato-header h1 {
-            font-size: 42px;
-            margin-bottom: 20px;
-        }
-
-        .contato-header p {
-            font-size: 18px;
-            color: var(--text-secondary);
-        }
-
-        .contato-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 40px;
-            margin-bottom: 60px;
-        }
-
-        .contato-info {
-            background: var(--bg-primary);
-            border-radius: 12px;
-            padding: 40px;
-            border: 1px solid var(--border);
-        }
-
-        .contato-info h2 {
-            font-size: 28px;
-            margin-bottom: 30px;
-            color: var(--primary);
-        }
-
-        .contato-item {
-            display: flex;
-            align-items: start;
-            gap: 20px;
-            margin-bottom: 30px;
-        }
-
-        .contato-icon {
-            width: 50px;
-            height: 50px;
-            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-        }
-
-        .contato-icon i {
-            font-size: 24px;
-            color: white;
-        }
-
-        .contato-details h3 {
-            font-size: 18px;
-            margin-bottom: 8px;
-            color: var(--text-primary);
-        }
-
-        .contato-details p {
-            color: var(--text-secondary);
-            line-height: 1.6;
-        }
-
-        .contato-details a {
-            color: var(--primary);
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        .contato-details a:hover {
-            text-decoration: underline;
-        }
-
-        .contato-form {
-            background: var(--bg-primary);
-            border-radius: 12px;
-            padding: 40px;
-            border: 1px solid var(--border);
-        }
-
-        .contato-form h2 {
-            font-size: 28px;
-            margin-bottom: 30px;
-            color: var(--primary);
-        }
-
-        .form-group {
-            margin-bottom: 25px;
-        }
-
-        .form-group label {
-            display: block;
-            margin-bottom: 8px;
-            font-weight: 600;
-            color: var(--text-primary);
-        }
-
-        .form-group input,
-        .form-group textarea {
-            width: 100%;
-            padding: 14px;
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            background: var(--bg-secondary);
-            color: var(--text-primary);
-            font-size: 15px;
-            font-family: inherit;
-            transition: all 0.2s;
-        }
-
-        .form-group textarea {
-            resize: vertical;
-            min-height: 150px;
-        }
-
-        .form-group input:focus,
-        .form-group textarea:focus {
-            outline: none;
-            border-color: var(--primary);
-            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
-        }
-
-        .social-links {
-            display: flex;
-            gap: 15px;
-            margin-top: 30px;
-        }
-
-        .social-btn {
-            width: 50px;
-            height: 50px;
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: var(--bg-secondary);
-            border: 1px solid var(--border);
-            color: var(--text-primary);
-            text-decoration: none;
-            transition: all 0.2s;
-        }
-
-        .social-btn:hover {
-            background: var(--primary);
-            color: white;
-            transform: translateY(-3px);
-            box-shadow: 0 8px 20px var(--shadow);
-        }
-
-        .social-btn i {
-            font-size: 20px;
-        }
-
-        .faq-section {
-            background: var(--bg-primary);
-            border-radius: 12px;
-            padding: 40px;
-            border: 1px solid var(--border);
-        }
-
-        .faq-section h2 {
-            font-size: 28px;
-            margin-bottom: 30px;
-            color: var(--primary);
-            text-align: center;
-        }
-
-        .faq-item {
-            margin-bottom: 20px;
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 20px;
-        }
-
-        .faq-item:last-child {
-            border-bottom: none;
-            padding-bottom: 0;
-        }
-
-        .faq-question {
-            font-size: 18px;
-            font-weight: 600;
-            color: var(--text-primary);
-            margin-bottom: 10px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .faq-question i {
-            color: var(--primary);
-        }
-
-        .faq-answer {
-            color: var(--text-secondary);
-            line-height: 1.8;
-            padding-left: 30px;
-        }
-
-        @media (max-width: 768px) {
-            .contato-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://comunicaapi.pje.jus.br; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="description" content="Perguntas frequentes sobre o DJEN Consultor, erros comuns da API do CNJ e como relatar problemas.">
+    <meta name="theme-color" content="#045742">
+    <meta name="color-scheme" content="light dark">
+    <title>Ajuda e contato - DJEN Consultor</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/icons/icon-192.png" type="image/png" sizes="192x192">
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/theme-init.js"></script>
+    <script type="module" src="js/app.js"></script>
 </head>
 
 <body>
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-brand">
-                <i class="fas fa-gavel"></i>
+    <ul class="skip-links" aria-label="Atalhos de teclado">
+        <li><a href="#conteudo" accesskey="1">Ir para o conteúdo <kbd>1</kbd></a></li>
+        <li><a href="#primaryNav" accesskey="2">Ir para o menu <kbd>2</kbd></a></li>
+        <li><a href="consulta.html#searchForm" accesskey="3">Ir para a busca <kbd>3</kbd></a></li>
+        <li><a href="#rodape" accesskey="4">Ir para o rodapé <kbd>4</kbd></a></li>
+    </ul>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">
+                <svg class="icon brand-icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-logo"></use></svg>
                 <span>DJEN Consultor</span>
-            </div>
-            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Menu">
-                <i class="fas fa-bars"></i>
-            </button>
-            <div class="nav-links" id="navLinks">
-                <a href="index.html">Início</a>
-                <a href="consulta.html">Consultar</a>
-                <a href="sobre.html">Sobre</a>
-                <a href="contato.html">Contato</a>
-            </div>
-            <button id="themeToggle" class="theme-toggle" aria-label="Alternar tema">
-                <i class="fas fa-moon"></i>
-            </button>
-        </div>
-    </nav>
-
-    <main class="contato-content">
-        <div class="contato-header">
-            <h1>Entre em Contato</h1>
-            <p>Tem dúvidas, sugestões ou encontrou algum problema? Estamos aqui para ajudar!</p>
-        </div>
-
-        <div class="contato-grid">
-            <div class="contato-info">
-                <h2>Informações de Contato</h2>
-
-                <div class="contato-item">
-                    <div class="contato-icon">
-                        <i class="fab fa-github"></i>
-                    </div>
-                    <div class="contato-details">
-                        <h3>GitHub</h3>
-                        <p>Acesse nosso repositório para contribuir com o projeto, reportar bugs ou sugerir melhorias.
-                        </p>
-                        <a href="https://github.com/LeowLopez/djen-consultor"
-                            target="_blank">github.com/LeowLopez/DJEN-Consultor</a>
-                    </div>
-                </div>
-
-                <div class="contato-item">
-                    <div class="contato-icon">
-                        <i class="fas fa-envelope"></i>
-                    </div>
-                    <div class="contato-details">
-                        <h3>E-mail</h3>
-                        <p>Envie suas dúvidas ou sugestões diretamente para nosso e-mail.</p>
-                        <a href="mailto:contato@djenconsultor.com">contato@djenconsultor.com</a>
-                    </div>
-                </div>
-
-                <div class="contato-item">
-                    <div class="contato-icon">
-                        <i class="fas fa-bug"></i>
-                    </div>
-                    <div class="contato-details">
-                        <h3>Reportar Bug</h3>
-                        <p>Encontrou algum problema? Abra uma issue no GitHub com detalhes do erro.</p>
-                        <a href="https://github.com/issues" target="_blank">Reportar Issue</a>
-                    </div>
-                </div>
-
-                <div class="social-links">
-                    <a href="https://github.com" target="_blank" class="social-btn" title="GitHub">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="https://twitter.com" target="_blank" class="social-btn" title="Twitter">
-                        <i class="fab fa-twitter"></i>
-                    </a>
-                    <a href="https://linkedin.com" target="_blank" class="social-btn" title="LinkedIn">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="mailto:contato@djenconsultor.com" class="social-btn" title="E-mail">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-                </div>
-            </div>
-
-            <div class="contato-form">
-                <h2>Envie uma Mensagem</h2>
-                <form id="contactForm" onsubmit="handleSubmit(event)">
-                    <div class="form-group">
-                        <label for="name">Nome</label>
-                        <input type="text" id="name" name="name" required placeholder="Seu nome completo">
-                    </div>
-
-                    <div class="form-group">
-                        <label for="email">E-mail</label>
-                        <input type="email" id="email" name="email" required placeholder="seu@email.com">
-                    </div>
-
-                    <div class="form-group">
-                        <label for="subject">Assunto</label>
-                        <input type="text" id="subject" name="subject" required placeholder="Assunto da mensagem">
-                    </div>
-
-                    <div class="form-group">
-                        <label for="message">Mensagem</label>
-                        <textarea id="message" name="message" required
-                            placeholder="Escreva sua mensagem aqui..."></textarea>
-                    </div>
-
-                    <button type="submit" class="btn btn-primary btn-block">
-                        <i class="fas fa-paper-plane"></i>
-                        Enviar Mensagem
-                    </button>
-                </form>
+            </a>
+            <nav id="primaryNav" class="primary-nav" aria-label="Principal" tabindex="-1">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="consulta.html">Consultar</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="contato.html">Ajuda e contato</a></li>
+                    <li><a href="acessibilidade.html">Acessibilidade</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button type="button" id="installBtn" class="icon-btn" hidden title="Instalar aplicativo">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-install"></use></svg><span class="visually-hidden">Instalar aplicativo</span>
+                </button>
+                <button type="button" id="themeToggle" class="icon-btn">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-contrast"></use></svg><span class="visually-hidden">Alternar tema</span>
+                </button>
+                <button type="button" id="menuToggle" class="icon-btn menu-toggle" aria-controls="primaryNav" aria-expanded="false">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-menu"></use></svg><span class="visually-hidden">Abrir menu</span>
+                </button>
             </div>
         </div>
+    </header>
+    <div id="offlineBanner" class="offline-banner" role="status" hidden>
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-offline"></use></svg> Você está sem internet. Buscas salvas e o histórico continuam disponíveis, mas novas consultas precisam de conexão.
+    </div>
 
-        <div class="faq-section">
-            <h2>Perguntas Frequentes</h2>
+    <main id="conteudo" class="prose-page" tabindex="-1">
+        <div class="container narrow prose">
+            <h1>Ajuda e contato</h1>
+            <p class="lead">Respostas para as dúvidas mais comuns e canais para relatar problemas.</p>
 
-            <div class="faq-item">
-                <div class="faq-question">
-                    <i class="fas fa-question-circle"></i>
-                    Como funciona a consulta de processos?
-                </div>
-                <div class="faq-answer">
-                    A ferramenta extrai automaticamente os números de processo do texto que você colar, consulta a API
-                    pública do DJEN e exibe os resultados de forma organizada. Você pode filtrar por data, tribunal e
-                    tipo de comunicação.
-                </div>
+            <h2 id="perguntas">Perguntas frequentes</h2>
+            <div class="faq-list">
+                <details class="faq" id="erro-403">
+                    <summary>Apareceu “A API do DJEN recusou a conexão (erro 403)”. O que fazer?</summary>
+                    <div class="faq-body"><p>A API do CNJ só aceita acessos de conexões localizadas no Brasil. Se você usa VPN, proxy, “modo de economia de dados” com servidor no exterior ou está viajando, desative-os e tente de novo. Redes corporativas com saída internacional também podem causar o erro.</p></div>
+                </details>
+                <details class="faq" id="pausa">
+                    <summary>Por que a consulta “pausou” e mostrou uma contagem regressiva?</summary>
+                    <div class="faq-body"><p>A API limita quantas consultas cada conexão pode fazer em pouco tempo. Quando ela avisa que o limite foi atingido, a ferramenta espera (normalmente um minuto) e continua sozinha. Forçar novas tentativas nesse momento pode prolongar o bloqueio, por isso a pausa é respeitada até mesmo se você recarregar a página.</p></div>
+                </details>
+                <details class="faq" id="demora">
+                    <summary>Por que consultar muitos processos demora?</summary>
+                    <div class="faq-body"><p>Cada processo exige uma requisição, e a ferramenta faz no máximo uma por segundo para não ser bloqueada. Uma lista de 120 processos leva cerca de dois minutos. Você pode interromper a qualquer momento e manter o que já foi obtido.</p></div>
+                </details>
+                <details class="faq" id="datas">
+                    <summary>Qual a diferença entre disponibilização e publicação?</summary>
+                    <div class="faq-body"><p>A data mostrada é a de <strong>disponibilização</strong> no DJEN. Pela Lei 11.419/2006 (art. 4º), considera-se como data da <strong>publicação</strong> o primeiro dia útil seguinte, e os prazos começam a contar no primeiro dia útil após a publicação. Feriados locais podem alterar a contagem: confira sempre.</p></div>
+                </details>
+                <details class="faq" id="certidao">
+                    <summary>O que é o botão “Certidão”?</summary>
+                    <div class="faq-body"><p>Abre o PDF oficial gerado pelo CNJ que certifica a publicação daquela comunicação. É o documento a usar se precisar comprovar data de publicação. Ele também só abre a partir de conexões no Brasil.</p></div>
+                </details>
+                <details class="faq" id="nao-encontrei">
+                    <summary>Sei que houve publicação, mas ela não apareceu.</summary>
+                    <div class="faq-body"><ul><li>Amplie o período: algumas publicações aparecem com um dia de atraso.</li><li>Na busca por OAB, marque <em>Incluir variações do número</em>; vários tribunais gravam a OAB com sufixo (por exemplo, 12345-A).</li><li>Na busca por nome, tente só parte do nome, sem abreviações.</li><li>Remova o filtro de tribunal ou confira a sigla.</li><li>Nem todo ato é publicado no DJEN: intimações feitas pelo sistema do tribunal (portal eletrônico) podem não constar.</li></ul></div>
+                </details>
+                <details class="faq" id="digito">
+                    <summary>O que significa “dígito verificador inválido”?</summary>
+                    <div class="faq-body"><p>Todo número de processo no padrão CNJ tem dois dígitos de controle (os dois após o hífen). Se eles não batem com o restante, quase sempre houve erro de digitação. Esses números são ignorados para não gastar consultas à toa.</p></div>
+                </details>
+                <details class="faq" id="novas">
+                    <summary>Como funciona o selo “Nova”?</summary>
+                    <div class="faq-body"><p>Quando você repete a mesma busca neste aparelho, as comunicações que ainda não tinham aparecido recebem o selo. O registro fica só no seu navegador.</p></div>
+                </details>
+                <details class="faq" id="celular">
+                    <summary>Dá para usar no celular como aplicativo?</summary>
+                    <div class="faq-body"><p>Sim. No Android (Chrome), use o botão de instalar no topo da página ou o menu do navegador &gt; <em>Instalar aplicativo</em>. No iPhone (Safari), toque em Compartilhar &gt; <em>Adicionar à Tela de Início</em>. Depois de instalado, buscas salvas e consultas recentes abrem sem internet.</p></div>
+                </details>
+                <details class="faq" id="dados">
+                    <summary>Meus dados ficam guardados em algum lugar?</summary>
+                    <div class="faq-body"><p>Só no seu aparelho. Não há servidor da ferramenta recebendo suas buscas. Veja a <a href="sobre.html#privacidade">política de privacidade</a>.</p></div>
+                </details>
             </div>
 
-            <div class="faq-item">
-                <div class="faq-question">
-                    <i class="fas fa-question-circle"></i>
-                    Os dados consultados ficam armazenados?
-                </div>
-                <div class="faq-answer">
-                    Não. Todas as consultas são feitas diretamente do seu navegador para a API do DJEN. Nenhum dado é
-                    enviado ou armazenado em nossos servidores. As informações ficam apenas no seu navegador.
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <div class="faq-question">
-                    <i class="fas fa-question-circle"></i>
-                    Existe limite de consultas?
-                </div>
-                <div class="faq-answer">
-                    O limite de consultas é determinado pela API pública do DJEN. Geralmente, há um rate limit para
-                    evitar sobrecarga. A ferramenta adiciona um intervalo de 1 segundo entre cada consulta para
-                    respeitar esses limites.
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <div class="faq-question">
-                    <i class="fas fa-question-circle"></i>
-                    Posso contribuir com o projeto?
-                </div>
-                <div class="faq-answer">
-                    Sim! O projeto é de código aberto. Você pode contribuir com código, documentação, reportar bugs ou
-                    sugerir melhorias através do GitHub. Toda contribuição é bem-vinda!
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <div class="faq-question">
-                    <i class="fas fa-question-circle"></i>
-                    A ferramenta funciona em dispositivos móveis?
-                </div>
-                <div class="faq-answer">
-                    Sim! A interface é totalmente responsiva e funciona em smartphones, tablets e desktops. O layout se
-                    adapta automaticamente ao tamanho da tela do dispositivo.
-                </div>
-            </div>
+            <h2 id="contato">Fale com o projeto</h2>
+            <p>O canal oficial é o repositório no GitHub. Lá você pode relatar erros, sugerir melhorias ou acompanhar o que está sendo feito.</p>
+            <ul class="contact-list">
+                <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-alert"></use></svg> <a href="https://github.com/LeowLopez/DJEN-Consultor/issues/new" target="_blank" rel="noopener noreferrer">Relatar um problema<span class="visually-hidden"> no GitHub (abre em nova janela)</span></a>
+                    <span class="muted">Informe o que tentou fazer, a mensagem exibida e o navegador. Não inclua dados de processos sigilosos.</span></li>
+                <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-github"></use></svg> <a href="https://github.com/LeowLopez/DJEN-Consultor" target="_blank" rel="noopener noreferrer">Repositório do projeto <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-external"></use></svg><span class="visually-hidden"> (abre em nova janela)</span></a></li>
+                <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-access"></use></svg> <a href="acessibilidade.html#reportar">Relatar uma barreira de acessibilidade</a></li>
+            </ul>
+            <p class="note"><svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-info"></use></svg> Dúvidas sobre o conteúdo de uma publicação devem ser tratadas com o tribunal responsável. O DJEN Consultor apenas exibe o que a API do CNJ retorna.</p>
         </div>
     </main>
 
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>DJEN Consultor</h4>
-                    <p>Ferramenta gratuita para consulta de comunicações judiciais através da API pública do DJEN.</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Links Rápidos</h4>
-                    <ul>
-                        <li><a href="consulta.html">Consultar</a></li>
-                        <li><a href="sobre.html">Sobre</a></li>
-                        <li><a href="contato.html">Contato</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Recursos</h4>
-                    <ul>
-                        <li><a href="https://comunicaapi.pje.jus.br/api/v1/comunicacao" target="_blank">API DJEN</a>
-                        </li>
-                        <li><a href="https://github.com" target="_blank">GitHub</a></li>
-                    </ul>
-                </div>
+
+    <footer id="rodape" class="site-footer" tabindex="-1">
+        <div class="footer-inner">
+            <div class="footer-col">
+                <p class="footer-title">DJEN Consultor</p>
+                <p>Ferramenta independente e gratuita para consultar comunicações processuais publicadas no Diário de Justiça Eletrônico Nacional. Não é um serviço oficial e não tem vínculo com o CNJ ou com tribunais.</p>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 DJEN Consultor.</p>
+            <nav class="footer-col" aria-label="Rodapé">
+                <p class="footer-title">Páginas</p>
+                <ul>
+                    <li><a href="consulta.html">Consultar</a></li>
+                    <li><a href="sobre.html#privacidade">Privacidade</a></li>
+                    <li><a href="contato.html">Ajuda e contato</a></li>
+                    <li><a href="acessibilidade.html">Acessibilidade</a></li>
+                </ul>
+            </nav>
+            <div class="footer-col">
+                <p class="footer-title">Fontes oficiais</p>
+                <ul>
+                    <li><a href="https://comunica.pje.jus.br/" target="_blank" rel="noopener noreferrer">Portal Comunica PJe (DJEN) <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-external"></use></svg><span class="visually-hidden"> (abre em nova janela)</span></a></li>
+                    <li><a href="https://www.cnj.jus.br/" target="_blank" rel="noopener noreferrer">Conselho Nacional de Justiça <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-external"></use></svg><span class="visually-hidden"> (abre em nova janela)</span></a></li>
+                    <li><a href="https://github.com/LeowLopez/DJEN-Consultor" target="_blank" rel="noopener noreferrer">Código-fonte no GitHub <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-external"></use></svg><span class="visually-hidden"> (abre em nova janela)</span></a></li>
+                </ul>
             </div>
         </div>
+        <p class="footer-bottom">&copy; <span id="year">2026</span> DJEN Consultor.</p>
     </footer>
-    
-    <script src="menu.js"></script>
-    <script src="theme.js"></script>
-    <script>
-        function handleSubmit(event) {
-            event.preventDefault();
-
-            const form = event.target;
-            const formData = new FormData(form);
-
-            // Simular envio (em produção, você implementaria o envio real)
-            const data = {
-                name: formData.get('name'),
-                email: formData.get('email'),
-                subject: formData.get('subject'),
-                message: formData.get('message')
-            };
-
-            console.log('Form data:', data);
-
-            // Mostrar mensagem de sucesso
-            const toast = document.createElement('div');
-            toast.className = 'status success';
-            toast.style.position = 'fixed';
-            toast.style.bottom = '20px';
-            toast.style.right = '20px';
-            toast.style.zIndex = '10000';
-            toast.innerHTML = '<i class="fas fa-check-circle"></i> Mensagem enviada com sucesso!';
-            document.body.appendChild(toast);
-
-            setTimeout(() => {
-                toast.remove();
-            }, 3000);
-
-            // Limpar formulário
-            form.reset();
-        }
-    </script>
 </body>
 
 </html>
